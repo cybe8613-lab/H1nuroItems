@@ -1,0 +1,19 @@
+item:
+  material: BLAZE_POWDER
+  name: '&6&lСила Хинуры'
+  lore:
+    - '&7Нажми SHIFT с предметом во второй руке'
+  glow: true
+triggers:
+  - OFFHAND_SHIFT
+  - RIGHT_CLICK
+actions:
+  - type: POTION
+    effect: STRENGTH
+    amplifier: 2
+    duration: 10
+  - type: SOUND
+    sound: ENTITY_PLAYER_LEVELUP
+  - type: MESSAGE
+    text: '&aТы получил эффект силы!'
+cooldown: 30
